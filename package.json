@@ -1,0 +1,65 @@
+{
+  "name": "@featureflip/toolbar",
+  "version": "0.1.0",
+  "description": "Developer toolbar for Featureflip - override feature flags in your own browser",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/canopy-labs/featureflip-toolbar.git"
+  },
+  "homepage": "https://featureflip.io/docs/sdks/browser/",
+  "keywords": [
+    "feature-flags",
+    "feature-toggles",
+    "featureflip",
+    "toolbar",
+    "devtools",
+    "browser",
+    "react"
+  ],
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:browser": "playwright test -c browser/playwright.config.ts",
+    "demo": "vite demo"
+  },
+  "peerDependencies": {
+    "@featureflip/browser": "^2.21.0"
+  },
+  "devDependencies": {
+    "@featureflip/browser": "^2.21.0",
+    "@featureflip/react": "^2.21.0",
+    "@microsoft/api-extractor": "^7.61.2",
+    "@playwright/test": "^1.66.1",
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-dts": "^5.1.2",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
